@@ -1,0 +1,9 @@
+body { background-color: #f5f7fb; }
+.navbar-brand { letter-spacing: .5px; }
+.spot-card img { height: 180px; object-fit: cover; }
+.spot-card .card-title { font-size: 1.05rem; }
+.weather-emoji { font-size: 4.5rem; line-height: 1; }
+.auth-card { max-width: 440px; margin: 60px auto; }
+.schedule-thumb { width: 120px; height: 90px; object-fit: cover; border-radius: .5rem; }
+.msg-invalid { font-size: .85rem; color: #dc3545; min-height: 1.2em; }
+footer { color: #6c757d; font-size: .85rem; }

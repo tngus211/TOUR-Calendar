@@ -1,0 +1,8 @@
+weather.api.endpoint=https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0
+weather.api.key=YOUR_API_KEY_HERE
+tour.api.endpoint=https://apis.data.go.kr/B551011/KorService2
+tour.api.key=YOUR_API_KEY_HERE
+
+db.url=jdbc:mysql://localhost:3306/tour_calendar_db?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+db.username=root
+db.password=YOUR_DB_PASSWORD
